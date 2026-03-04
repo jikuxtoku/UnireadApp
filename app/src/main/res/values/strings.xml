@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">uniread</string>
+    <string name="eleven_api_key_1">d8c74b3bc4c92f749b5dd944e6afce5716fd6dfdb2e4804c926a196e932dc1bf</string>
+    <string name="eleven_api_key_2">bb0f7a8e6cc6ac0e86cb72ac4ca53bef779e5e4cc3b0d6da7e277a06ded5d4a9</string>
+    <string name="eleven_api_key_3">b24f20833e957ebdd9a172ab1a9bb46c137e7c12b1eab7bea08d45f6c6560b0f</string>
+    <string name="webster_intermediate_key">d96ba808-5b20-434f-adbc-47f4d9ef9027</string>
+    <string name="webster_learners_key">37545731-ad72-4e60-b679-a17c401f0d1c</string>
+</resources>

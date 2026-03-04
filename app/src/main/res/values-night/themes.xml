@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Uniread" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#311779</item>
+        <item name="colorSecondary">#ff80cbc4</item>
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+
+    <style name="ForceBlackSpinner" parent="@style/Widget.AppCompat.Spinner">
+        <item name="android:textColor">#000000</item>
+        <item name="android:backgroundTint">#000000</item>
+    </style>
+
+    <style name="ForceBlackInput" parent="@style/Widget.AppCompat.EditText">
+        <item name="android:textColor">#000000</item>
+        <item name="android:textColorHint">#808080</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+    </style>
+
+    <style name="Animation.Custom.BottomSheet" parent="Animation.AppCompat.Dialog">
+        <item name="android:windowEnterAnimation">@anim/design_bottom_sheet_slide_in</item>
+        <item name="android:windowExitAnimation">@anim/design_bottom_sheet_slide_out</item>
+    </style>
+
+    <style name="Widget.UniRead.Toolbar.Surface" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:theme">@style/ThemeOverlay.MaterialComponents.Toolbar.Surface</item>
+        <item name="android:background">#FFFFFF</item>
+        <item name="subtitleTextColor">#808080</item>
+        <item name="titleTextColor">#000000</item>
+    </style>
+
+    <style name="Theme.Uniread" parent="Base.Theme.Uniread" />
+</resources>

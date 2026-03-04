@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/appbg"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="16.0dip">
+
+    <TextView
+        android:id="@+id/tvSummary"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30.0dip"
+        android:layout_marginBottom="20.0dip"
+        android:background="@drawable/textviewborder"
+        android:gravity="center"
+        android:text="Loading performance data..."
+        android:textColor="@color/black"
+        android:textSize="18.0sp"
+        android:textStyle="bold" />
+
+    <com.github.mikephil.charting.charts.LineChart
+        android:id="@+id/lineChart"
+        android:layout_width="fill_parent"
+        android:layout_height="400.0dip"
+        android:layout_marginBottom="20.0dip"
+        android:background="@drawable/textviewborder"
+        android:backgroundTint="#fff8f4f8" />
+
+    <Button
+        android:id="@+id/btnLeaderboard"
+        android:layout_width="161.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10.0dip"
+        android:background="@drawable/buttonshape"
+        android:backgroundTint="#fff8f4f8"
+        android:text="Show Leaderboard"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="161.0dip"
+        android:layout_height="wrap_content"
+        android:background="@drawable/buttonshape"
+        android:backgroundTint="#fff8f4f8"
+        android:text="Reset Progress"
+        android:textColor="@color/white" />
+
+    <Button
+        android:id="@+id/btnBackz"
+        android:layout_width="100.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50.0dip"
+        android:background="@drawable/buttonshape"
+        android:backgroundTint="#fff8f8f8"
+        android:text="Back"
+        android:textColor="@color/white" />
+
+</LinearLayout>
